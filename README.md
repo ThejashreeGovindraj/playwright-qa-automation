@@ -32,3 +32,8 @@ npx playwright show-report
 ## Test Application
 
 https://qaplayground.dev
+
+## QA Playground Test
+
+The project contains a basic Playwright smoke test that verifies
+the QA Playground homepage loads successfully.
